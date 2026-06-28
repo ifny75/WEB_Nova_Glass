@@ -1,1 +1,7 @@
-"# WEB_Nova_Glass" 
+[🇷🇺] Данная работа полностью бесплатно, и её можно использовать без упоминания автора.
+
+[🇬🇧] This work is completely free and can be used without mentioning the author.
+
+<p align="center">
+  <img src="photo.png" width="1920">
+</p>
